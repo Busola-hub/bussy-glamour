@@ -1,5 +1,5 @@
 // Add the business WhatsApp number here in international format, without + or spaces.
-const WHATSAPP_NUMBER = "ADD_NUMBER_HERE";
+const WHATSAPP_NUMBER = "2348084108993";
 const enquiryText = "Hello Bussy Glamour, I'd like to ask about makeup services, availability and pricing.";
 const whatsappUrl = WHATSAPP_NUMBER === "ADD_NUMBER_HERE"
   ? "#contact"
