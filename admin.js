@@ -71,7 +71,7 @@
         const wrap = document.createElement("label");
         wrap.className = "admin-field";
         const label = document.createElement("span");
-        label.textContent = key.replaceAll("_", " ").replace(/\\b\\w/g, c => c.toUpperCase());
+        label.textContent = key.replaceAll("_", " ").replace(/\b\w/g, c => c.toUpperCase());
         const input = document.createElement(value.length > 90 ? "textarea" : "input");
         input.value = value;
         input.dataset.key = key;
