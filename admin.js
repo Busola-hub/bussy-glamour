@@ -1,6 +1,7 @@
 (() => {
   const SUPABASE_URL = "https://zxbvlqmxwzeiwkrtzlwy.supabase.co";
   const SUPABASE_KEY = "sb_publishable_5Lq0r5PYMWFHc-ozFWf7Og_pGzSnHTH";
+  const AUTH_REDIRECT_URL = "https://bussy-glamour.vercel.app/admin.html";
   const $ = (id) => document.getElementById(id);
   const status = $("admin-status");
   const authPanel = $("auth-panel");
@@ -118,7 +119,7 @@
     $("signup-button").disabled = true;
     message("Creating your account…");
     try {
-      const { data, error } = await db.auth.signUp({email, password});
+      const { data, error } = await db.auth.signUp({email, password, options: { emailRedirectTo: AUTH_REDIRECT_URL }});
       if (error) throw error;
       if (data.user) {
         $("setup-sql").hidden = false;
@@ -135,6 +136,33 @@
     } finally {
       authBusy = false;
       $("signup-button").disabled = false;
+    }
+  });
+
+
+  $("resend-confirmation-button").addEventListener("click", async () => {
+    if (authBusy) return;
+    const email = $("admin-email").value.trim();
+    if (!email) {
+      message("Enter your admin email address first.", true);
+      return;
+    }
+    authBusy = true;
+    $("resend-confirmation-button").disabled = true;
+    message("Sending a fresh confirmation email…");
+    try {
+      const { error } = await db.auth.resend({
+        type: "signup",
+        email,
+        options: { emailRedirectTo: AUTH_REDIRECT_URL }
+      });
+      if (error) throw error;
+      message("A new confirmation email has been requested. Check your inbox and Spam folder.");
+    } catch (error) {
+      message("Could not resend confirmation: " + (error?.message || String(error)), true);
+    } finally {
+      authBusy = false;
+      $("resend-confirmation-button").disabled = false;
     }
   });
 
