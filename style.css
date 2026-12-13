@@ -27,3 +27,26 @@ body{background:var(--cream);color:var(--ink)}
 .nav-cta{border-color:#8e789f}
 a:hover{transition:color .2s ease,background .2s ease}
 @media(max-width:800px){.nav-links{background:#f1edf4}}
+
+/* Refined charcoal and champagne-gold brand theme */
+:root{--cream:#f3f0e9;--paper:#fbf9f4;--ink:#292723;--muted:#777166;--rose:#b49a62;--line:#ddd6c8;--dark:#25231f;--heading-font:"Playfair Display",Georgia,serif}
+body{background:var(--cream);color:var(--ink)}
+.site-header{background:rgba(243,240,233,.97);border-color:#ddd6c8}
+.brand em,.eyebrow,.section-kicker,.service-number,h1 i,h2 i{color:#a88e58}
+.brand-mark{border-color:#b49a62;color:#a88e58}
+.hero{background:linear-gradient(120deg,#f3f0e9 0%,#e9e3d6 100%)}
+.hero-visual:before{border-color:#b49a62}
+.round-stamp{background:#b49a62;color:#25231f}
+.button-dark{background:#292723;color:#f8f5ed}
+.button-dark:hover{background:#9c8350}
+.intro,.gallery{background:#fbf9f4}
+.services,.page-hero{background:#e9e3d6}
+.service-card{border-color:#d9d0c0}
+.booking{background:#292723;color:#f8f5ed}
+.booking .eyebrow,.booking h2 i{color:#c3aa75}
+.button-light{background:#c3aa75;color:#292723}
+.nav-cta{border-color:#b49a62;color:#292723}
+.footer{background:#25231f;color:#eee9df}
+.footer .brand,.footer p{color:#eee9df}
+.footer .brand-mark{color:#c3aa75;border-color:#c3aa75}
+@media(max-width:800px){.nav-links{background:#f3f0e9}}
