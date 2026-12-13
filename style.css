@@ -8,3 +8,22 @@
 \n/* Enhanced studio manager */\n:root{--heading-font:"Playfair Display",Georgia,serif}h1,h2,h3{font-family:var(--heading-font)}.studio-nav{display:flex;gap:8px;overflow:auto;padding:20px 0;border-bottom:1px solid var(--line)}.studio-nav button{white-space:nowrap;padding:11px 15px;border:1px solid var(--line);background:transparent;cursor:pointer}.studio-nav button.active{background:var(--dark);color:white}.studio-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}.studio-stats p,.managed-card{padding:20px;border:1px solid var(--line);font-size:13px}.managed-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.managed-info{display:grid;gap:9px}.managed-info span,.upload-note{font-size:11px;color:var(--muted)}.managed-actions{display:flex;gap:14px}.managed-actions button{border:0;background:none;text-decoration:underline;cursor:pointer;font-size:11px}.admin-field{display:grid;gap:8px;margin:17px 0}.admin-field input,.admin-field textarea,.admin-field select{padding:13px;border:1px solid var(--line);background:white;font:14px "DM Sans",sans-serif}.admin-field input[type=color]{height:46px}.admin-panel section[hidden]{display:none}.admin-panel section{padding-top:20px}@media(max-width:700px){.studio-stats,.managed-list{grid-template-columns:1fr}}
 /* Portfolio video display fix */
 .portfolio-grid video,.gallery-grid video{display:block;width:100%;height:370px;object-fit:cover;background:#211b19;border:0}.gallery-grid video{height:280px}.portfolio-grid figure:has(video),.gallery-grid figure:has(video){min-width:0}.portfolio-grid video:focus-visible,.gallery-grid video:focus-visible{outline:2px solid var(--rose);outline-offset:3px}@media(max-width:800px){.portfolio-grid video{height:270px}.gallery-grid video{height:250px}}@media(max-width:430px){.portfolio-grid video{height:210px}.gallery-grid video{height:190px}}
+
+/* Bussy Glamour cool plum homepage refresh */
+:root{--cream:#f1edf4;--paper:#faf8fc;--ink:#292330;--muted:#716879;--rose:#a78bbd;--line:#ddd4e5;--dark:#30263a;--heading-font:"Playfair Display",Georgia,serif}
+body{background:var(--cream);color:var(--ink)}
+.site-header{background:rgba(241,237,244,.96);border-color:var(--line)}
+.brand em,.eyebrow,.section-kicker,.service-number,h1 i,h2 i{color:#a78bbd}
+.brand-mark{border-color:#a78bbd;color:#a78bbd}
+.hero{background:linear-gradient(120deg,#f1edf4 0%,#e8dfed 100%)}
+.hero-visual:before{border-color:#bda9cb}
+.round-stamp{background:#88709b}
+.button-dark{background:#30263a}
+.button-dark:hover{background:#88709b}
+.intro,.gallery{background:#faf8fc}
+.services,.page-hero{background:#e8dfed}
+.booking{background:#30263a}
+.button-light{background:#f1edf4;color:#30263a}
+.nav-cta{border-color:#8e789f}
+a:hover{transition:color .2s ease,background .2s ease}
+@media(max-width:800px){.nav-links{background:#f1edf4}}
